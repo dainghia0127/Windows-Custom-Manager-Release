@@ -1,0 +1,11 @@
+{
+  "version": "0.1.1",
+  "notes": "Bản phát hành đầu tiên.",
+  "pub_date": "2026-12-18T03:42:42.831Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdGNMd1dqenZJY3FDNS9DaktYL25rbkNYb3dyaHlJK2U2MzlnUER0dWl3QkxuM0xPZUpVeXJaLzJFci9qNjlGVDFBN0FMVTliaitQZjZ0d1BQYW9zZHcva0JLWk9PRXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTY1MzYyCWZpbGU6V2luZG93cyBDdXN0b20gTWFuYWdlcl8wLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEKNG9qUzJjeDhTdjV6NmpXK1k3Nk1wVEFVTlN4SFlDS3c5MUx5R3NmMmMyRHdvMmNrQTQ4WVN2K3FTWXBoWWFybUM3cVd0MjVMaTdrdUJMbUV6QmpZQWc9PQo=",
+      "url": "https://github.com/dainghia0127/Windows-Custom-Manager-Release/raw/v0.1.1/WindowsCustomManager-setup.exe"
+    }
+  }
+}
