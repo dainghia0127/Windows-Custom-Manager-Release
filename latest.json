@@ -1,11 +1,11 @@
 {
-  "version": "0.1.2",
-  "notes": "Giữ nguyên menu đang mở (menu chuột phải, danh sách xổ xuống, menu của trình duyệt) khi chọn vùng chụp bằng phím tắt có Alt.",
-  "pub_date": "2026-12-18T06:44:13.048Z",
+  "version": "0.2.0",
+  "notes": "Thêm các trang Desktop (hình nền, sáng / tối), Workspace, Ghi chú, Mạng. Convert xuất được Word, Excel, PowerPoint, PDF. Dịch không đọc ô mật khẩu. Gỡ app thì con trỏ, hình nền, sáng / tối trở về như trước.",
+  "pub_date": "2026-12-26T07:13:55.035Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdGNMd1dqenZJY2dqRGhCSXVqaWNpR2NIUlc0eC9ubVZ2RTBrS3pLaTZmQi9hTzJxcHJSQnZwV3dxMnVDTC9MWTd5WGhSdEFjMnk5eGZ5MXhxRHFCMjFBdDVTWU5kUVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTc2MjUyCWZpbGU6V2luZG93cyBDdXN0b20gTWFuYWdlcl8wLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIKQ2VQd2g3OTA2NHpQWCtLcmc5bDBDYThySCtEK0ViNjR3cVROVXErZkxKakdaQVE2eHYrQXR4czN1MC9Jc1JOZHBSUCtHVFRlM1pPNW5vc0FzczBFQ0E9PQo=",
-      "url": "https://github.com/dainghia0127/Windows-Custom-Manager-Release/raw/v0.1.2/WindowsCustomManager-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSdGNMd1dqenZJY2pBUFhvS3YyeVRhNGFCME95ZmpPNWRrTjlzVUhvbFJBcStXUk9tT3I0WDRRU0UzMFpONmt6MlZPNTM0L01MNG9MYmVFRG8xbkJValBJSEhYU25IRWdvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MjY5MjM0CWZpbGU6V2luZG93cyBDdXN0b20gTWFuYWdlcl8wLjIuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjAKeTJQNGdlQ09BNkRvdUJLcVEySStvaUpvRzdnOXBDTWwrc3ErNWpZUzJ3Y1BRMEQ5dWNaSno2TXVGSWtPQUZuSkFwYU9RRlEwMkVVaXZicFZpbGVQRFE9PQo=",
+      "url": "https://github.com/dainghia0127/Windows-Custom-Manager-Release/raw/v0.2.0/WindowsCustomManager-setup.exe"
     }
   }
 }
